@@ -1,0 +1,6 @@
+{
+  "name": "Vanguard Arena",
+  "description": "Top-down 2D twin-stick shooter prototype with shield/armor defense layers, tactical cover, and tech/biotic power combos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
